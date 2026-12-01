@@ -63,4 +63,4 @@ Variables anonymisées, deux jours de transactions seulement, 1 081 doublons con
 
 ### Installation
 ```bash
-git clone https://github.com/chaima-raboudi/fraud-detection-deep-learning.git
+git clone https://github.com/chaima-raboudi/Detection_Fraude_Carte_Bancaire
