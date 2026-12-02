@@ -7,3 +7,4 @@ imbalanced-learn
 tensorflow>=2.16
 xgboost>=2.0
 jupyter
+gradio
